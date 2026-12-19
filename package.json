@@ -1,0 +1,11 @@
+{
+  "name": "skyblue-landing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SKYBLUE static landing page",
+  "type": "module",
+  "scripts": {
+    "dev": "node dev.mjs",
+    "start": "node dev.mjs"
+  }
+}

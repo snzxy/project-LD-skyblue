@@ -1,0 +1,22 @@
+# Dependencies and generated output (project currently has none)
+node_modules/
+dist/
+.vercel/
+
+# Environment files and credentials
+.env
+.env.*
+*.pem
+*.key
+*.p12
+
+# Local logs and OS files
+*.log
+.DS_Store
+
+# Local assistant tooling and internal audit notes
+.agents/
+.claude/
+.grok/
+skills-lock.json
+PRE-LAUNCH-AUDIT.md

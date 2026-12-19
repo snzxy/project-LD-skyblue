@@ -1,0 +1,19 @@
+# Files needed locally but not part of the public static site
+node_modules/
+.vercel/
+.agents/
+.claude/
+.grok/
+.git/
+.gitignore
+.vercelignore
+.env*
+*.pem
+*.key
+*.p12
+*.log
+README.md
+PRE-LAUNCH-AUDIT.md
+dev.mjs
+package.json
+skills-lock.json
